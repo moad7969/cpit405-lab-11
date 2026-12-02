@@ -1,0 +1,30 @@
+<!-- CPIT-405 Lab 11 — Ajax (JSON + PHP) -->
+<!-- Student: Mohammed Abdullah Alharbi — ID: 2337452 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPIT-405 Lab 11 - Ajax with JSON and PHP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>CPIT-405 Lab 11</h1>
+    <p>Ajax · PHP array → JSON → JavaScript</p>
+  </header>
+  <main>
+    <p>Click a button to request <code>students.php</code> with Ajax. The JSON response is printed in the browser console (F12 → Console) and shown in the table below.</p>
+    <div class="buttons">
+      <button id="xhrBtn">Load with XMLHttpRequest</button>
+      <button id="fetchBtn">Load with fetch()</button>
+    </div>
+    <p id="status" class="status"></p>
+    <table id="table" hidden>
+      <thead><tr><th>Name</th><th>Total</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
